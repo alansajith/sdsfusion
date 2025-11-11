@@ -1,0 +1,35 @@
+# Byte-compiled / cache files
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Model weights and datasets
+*.pt
+*.pth
+*.ckpt
+*.weights
+*.h5
+*.onnx
+*.tfevents.*
+*.npz
+*.npy
+*.pkl
+
+# Logs and outputs
+*.log
+logs/
+*/logs/
+*/train_model/
+*.txt
+
+# Mac and system files
+.DS_Store
+Thumbs.db
+
+# Other
+*.tmp
+*.bak
